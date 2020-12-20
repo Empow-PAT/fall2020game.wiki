@@ -1,1 +1,0 @@
-Art team - please explain `__init__.py` and give quick descriptions of each image
