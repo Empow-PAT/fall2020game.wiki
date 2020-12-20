@@ -1,4 +1,3 @@
-## Gameplay Team
 Members: Aaron, Adam
 
 Documentation as of 12/21/20
