@@ -5,7 +5,7 @@ Documentation as of 12/21/20
 ### Overview
 We worked on....
 
-### Related documentation
+### Related Documentation
 - [[Images/]]
 - [[main.py]]
 
