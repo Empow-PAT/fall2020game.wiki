@@ -7,11 +7,11 @@ We worked on....
 
 ### Related Documentation
 - [[Images/]]
-- [[main.py]]
+- [[run.py]]
 
 
 ```
 Alex's notes:
-main.py: lines 23-29, 63-75, 83-93
+run.py: lines 23-29, 63-75, 83-93
 Images folder - explain __init__.py and give quick descriptions of each image
 ```
