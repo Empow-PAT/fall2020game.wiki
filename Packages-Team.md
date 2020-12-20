@@ -1,4 +1,3 @@
-## Packages Team
 Members: Raj, Gabe
 
 Documentation as of 12/21/20
