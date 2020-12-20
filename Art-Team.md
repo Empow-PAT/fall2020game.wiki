@@ -5,13 +5,13 @@ Documentation as of 12/21/20
 ### Overview
 We worked on....
 
-### Related Documentation
-- [[Images/]]
-- [[run.py]]
+### Related Files
+- [Images/](https://github.com/Empow-PAT/fall2020game/tree/master/Images)
+- [run.py](https://github.com/Empow-PAT/fall2020game/blob/master/run.py)
 
 
 ```
-Alex's notes:
+Please comment in code:
 run.py: lines 23-29, 63-75, 83-93
-Images folder - explain __init__.py and give quick descriptions of each image
+Images folder - __init__.py 
 ```
