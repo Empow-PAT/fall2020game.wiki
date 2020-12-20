@@ -2,9 +2,9 @@ Welcome to the Astral Run wiki!
 
 Teams:
 
-- [[Art]] - Raj, Gabe
-- [[Gameplay]] - Aaron, Adam
-- [[Packages]] - Javi, Nathan, Asmee
+- [[Art|Art Team]] - Raj, Gabe
+- [[Gameplay|Gameplay Team]] - Aaron, Adam
+- [[Packages|Packages Team]] - Javi, Nathan, Asmee
 
 Files:
 - [[Images/]]
