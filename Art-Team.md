@@ -1,4 +1,3 @@
-## Art Team
 Members: Javi, Nathan, Asmee
 
 Documentation as of 12/21/20
