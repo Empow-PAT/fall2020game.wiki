@@ -8,7 +8,7 @@ We worked on....
 ### Related Files
 - [run.py](https://github.com/Empow-PAT/fall2020game/blob/master/run.py)
 - [pickle_func.py](https://github.com/Empow-PAT/fall2020game/blob/master/pickle_func.py)
-   - Brief explanation:
+   - Brief explanation: Creates simple functions like reading from a file using the pickle python package.
 - [readonly.py](https://github.com/Empow-PAT/fall2020game/blob/master/readonly.py)
    - Brief explanation:
 - [apis/start_screen.py](https://github.com/Empow-PAT/fall2020game/blob/master/apis/start_screen.py) (I think?)
