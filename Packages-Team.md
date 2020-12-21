@@ -3,7 +3,7 @@ Members: Raj, Gabe
 Documentation as of 12/21/20
 
 ### Overview
-We worked on....
+We worked on API stuff.
 
 ### Related Files
 - [run.py](https://github.com/Empow-PAT/fall2020game/blob/master/run.py)
